@@ -1,0 +1,12 @@
+h1{
+    color: red;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-size:30px;
+    font-style: oblique;
+    font-weight: bolder;
+    text-align: start;
+    text-transform:capitalize;
+    text-decoration:underline overline dashed;
+    word-spacing: 30px;
+    letter-spacing: 20px;
+}
